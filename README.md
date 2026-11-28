@@ -1,32 +1,11 @@
-# TabNine
+# 补阙（buque）— TabNine 收编版
 
-This is the repository for the backend of [TabNine](https://tabnine.com), the all-language autocompleter.
-There are no source files here because the backend is closed source.
+> 原项目：[codota/TabNine](https://github.com/codota/TabNine)（10,756★）· AI Code Completions。
 
-You can make feature requests by filing an issue. You are also welcome to make pull requests for changes to the configuration files.
+本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
 
-`languages.yml` determines which file extensions are considered part of the same language. (For example, identifiers from `.c` files will be suggested in `.h` files.)
+## 快速上手
+安装、构建与使用见原版文档：[docs/README-upstream.md](docs/README-upstream.md)
 
-`language_tokenization.json` determines how languages are tokenized. For example, identifiers can contain dashes in Lisp, but not in Java.
-
-If your feature request is specific to a particular editor's TabNine client, please file an issue in one of these repositories:
-
-- [VS Code](https://github.com/zxqfl/tabnine-vscode)
-- [Sublime Text](https://github.com/zxqfl/tabnine-sublime)
-- [Vim](https://github.com/zxqfl/tabnine-vim)
-- [Atom](https://github.com/zxqfl/tabnine-atom)
-
-You may be interested in these TabNine clients written by **third parties**:
-
-> **_NOTE:_** Codota is **not** validating any code in those plugins and is not responsible for them by any means.
-- [Emacs](https://github.com/TommyX12/company-tabnine)
-- [Vim (Deoplete)](https://github.com/tbodt/deoplete-tabnine)
-- [Eclipse](https://github.com/GitPopcorn/tabnine-eclipse)
-- Your client https://github.com/codota/TabNine/blob/master/HowToWriteAClient.md
-
-# Supported Architectures
-- x86_64-unknown-linux-musl
-- x86_64-apple-darwin
-- aarch64-apple-darwin
-- i686-pc-windows-gnu
-- x86_64-pc-windows-gnu
+## 致谢
+感谢 codota 及约 19 位贡献者。上游已归档、议题关闭，致谢见 [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md)。许可见 [LICENSE](LICENSE)（MIT，原样保留）。
