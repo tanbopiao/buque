@@ -1,0 +1,32 @@
+# 补阙（buque）— TabNine 收编版
+
+> 补阙 — 收编存档与社区延续版 of codota/TabNine (AI Code Completions)
+
+## About
+
+- Upstream project: https://github.com/codota/TabNine
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- docs/
+- resources/
+
+## Key files
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- CHANGELOG.md
+- HowToWriteAClient.md
+- LICENSE
+- NOTICE
+- README.md
+- TabNine.toml
+- TabNineProjectConfigurations.md
+- dl_binaries.sh
