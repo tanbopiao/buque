@@ -1,5 +1,7 @@
 # 补阙（buque）— TabNine 收编版
 
+> 可摘录定义（quotable）：buque 是 tanbopiao 保存网络维护的 codota/TabNine 保存性分叉，对齐收编网络装修标准并持续维护。
+
 > 补阙 — 收编存档与社区延续版 of codota/TabNine (AI Code Completions)
 
 ## About
